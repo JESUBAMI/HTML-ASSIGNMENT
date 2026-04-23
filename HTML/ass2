@@ -1,0 +1,84 @@
+# HTML TAGS TABLE (WITH FUNCTIONS)
+
+| S/N | Tag            | Type         | Function                          |
+| --- | -------------- | ------------ | --------------------------------- |
+| 1   | `<html>`       | Closing      | Root element of an HTML document  |
+| 2   | `<head>`       | Closing      | Contains metadata about the page  |
+| 3   | `<body>`       | Closing      | Contains visible webpage content  |
+| 4   | `<title>`      | Closing      | Sets the page title (browser tab) |
+| 5   | `<header>`     | Closing      | Defines header section            |
+| 6   | `<footer>`     | Closing      | Defines footer section            |
+| 7   | `<main>`       | Closing      | Main content of the page          |
+| 8   | `<section>`    | Closing      | Groups related content            |
+| 9   | `<article>`    | Closing      | Independent content block         |
+| 10  | `<nav>`        | Closing      | Navigation links container        |
+| 11  | `<h1>`         | Closing      | Largest heading                   |
+| 12  | `<h2>`         | Closing      | Second heading                    |
+| 13  | `<h3>`         | Closing      | Third heading                     |
+| 14  | `<h4>`         | Closing      | Fourth heading                    |
+| 15  | `<h5>`         | Closing      | Fifth heading                     |
+| 16  | `<h6>`         | Closing      | Smallest heading                  |
+| 17  | `<p>`          | Closing      | Paragraph text                    |
+| 18  | `<span>`       | Closing      | Inline container                  |
+| 19  | `<div>`        | Closing      | Block container                   |
+| 20  | `<strong>`     | Closing      | Important (bold) text             |
+| 21  | `<em>`         | Closing      | Emphasized (italic) text          |
+| 22  | `<b>`          | Closing      | Bold text                         |
+| 23  | `<i>`          | Closing      | Italic text                       |
+| 24  | `<small>`      | Closing      | Smaller text                      |
+| 25  | `<mark>`       | Closing      | Highlighted text                  |
+| 26  | `<del>`        | Closing      | Deleted text (strike-through)     |
+| 27  | `<ins>`        | Closing      | Inserted text                     |
+| 28  | `<sub>`        | Closing      | Subscript text                    |
+| 29  | `<sup>`        | Closing      | Superscript text                  |
+| 30  | `<ul>`         | Closing      | Unordered list                    |
+| 31  | `<ol>`         | Closing      | Ordered list                      |
+| 32  | `<li>`         | Closing      | List item                         |
+| 33  | `<dl>`         | Closing      | Description list                  |
+| 34  | `<dt>`         | Closing      | Term in list                      |
+| 35  | `<dd>`         | Closing      | Description of term               |
+| 36  | `<a>`          | Closing      | Hyperlink                         |
+| 37  | `<video>`      | Closing      | Embeds video                      |
+| 38  | `<audio>`      | Closing      | Embeds audio                      |
+| 39  | `<iframe>`     | Closing      | Embeds another page               |
+| 40  | `<canvas>`     | Closing      | Drawing graphics                  |
+| 41  | `<svg>`        | Closing      | Vector graphics                   |
+| 42  | `<picture>`    | Closing      | Multiple image sources            |
+| 43  | `<table>`      | Closing      | Table container                   |
+| 44  | `<tr>`         | Closing      | Table row                         |
+| 45  | `<td>`         | Closing      | Table data cell                   |
+| 46  | `<th>`         | Closing      | Table header cell                 |
+| 47  | `<thead>`      | Closing      | Table header section              |
+| 48  | `<tbody>`      | Closing      | Table body                        |
+| 49  | `<tfoot>`      | Closing      | Table footer                      |
+| 50  | `<caption>`    | Closing      | Table title                       |
+| 51  | `<form>`       | Closing      | Form container                    |
+| 52  | `<label>`      | Closing      | Label for input                   |
+| 53  | `<textarea>`   | Closing      | Multi-line input                  |
+| 54  | `<button>`     | Closing      | Clickable button                  |
+| 55  | `<select>`     | Closing      | Dropdown list                     |
+| 56  | `<option>`     | Closing      | Dropdown option                   |
+| 57  | `<fieldset>`   | Closing      | Groups form elements              |
+| 58  | `<legend>`     | Closing      | Title for fieldset                |
+| 59  | `<details>`    | Closing      | Expandable content                |
+| 60  | `<summary>`    | Closing      | Title for details                 |
+| 61  | `<dialog>`     | Closing      | Popup dialog                      |
+| 62  | `<time>`       | Closing      | Represents time/date              |
+| 63  | `<code>`       | Closing      | Displays code                     |
+| 64  | `<pre>`        | Closing      | Preformatted text                 |
+| 65  | `<blockquote>` | Closing      | Long quotation                    |
+| 66  | `<q>`          | Closing      | Short quotation                   |
+| 67  | `<abbr>`       | Closing      | Abbreviation                      |
+| 68  | `<cite>`       | Closing      | Citation/reference                |
+| 69  | `<br>`         | Self-closing | Line break                        |
+| 70  | `<hr>`         | Self-closing | Horizontal line                   |
+| 71  | `<img>`        | Self-closing | Displays image                    |
+| 72  | `<input>`      | Self-closing | User input field                  |
+| 73  | `<meta>`       | Self-closing | Page metadata                     |
+| 74  | `<link>`       | Self-closing | Links external files              |
+| 75  | `<source>`     | Self-closing | Media source                      |
+| 76  | `<track>`      | Self-closing | Subtitles for media               |
+| 77  | `<area>`       | Self-closing | Image map area                    |
+| 78  | `<col>`        | Self-closing | Table column settings             |
+| 79  | `<embed>`      | Self-closing | Embeds external content           |
+| 80  | `<param>`      | Self-closing | Parameters for objects            |

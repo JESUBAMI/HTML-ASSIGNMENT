@@ -1,0 +1,95 @@
+CLOSING TAGS (60 Examples)
+🧱 Structure Tags
+<html></html>
+<head></head>
+<body></body>
+<title></title>
+<header></header>
+<footer></footer>
+<main></main>
+<section></section>
+<article></article>
+<nav></nav>
+🔤 Text Tags
+<h1></h1>
+<h2></h2>
+<h3></h3>
+<h4></h4>
+<h5></h5>
+<h6></h6>
+<p></p>
+<span></span>
+<div></div>
+<strong></strong>
+<em></em>
+<b></b>
+<i></i>
+<small></small>
+<mark></mark>
+<del></del>
+<ins></ins>
+<sub></sub>
+<sup></sup>
+📋 List Tags
+<ul></ul>
+<ol></ol>
+<li></li>
+<dl></dl>
+<dt></dt>
+<dd></dd>
+🔗 Link & Media
+<a></a>
+<video></video>
+<audio></audio>
+<iframe></iframe>
+<canvas></canvas>
+<svg></svg>
+<picture></picture>
+🧾 Table Tags
+<table></table>
+<tr></tr>
+<td></td>
+<th></th>
+<thead></thead>
+<tbody></tbody>
+<tfoot></tfoot>
+<caption></caption>
+📝 Form Tags
+<form></form>
+<label></label>
+<textarea></textarea>
+<button></button>
+<select></select>
+<option></option>
+<fieldset></fieldset>
+<legend></legend>
+⚙️ Others
+<details></details>
+<summary></summary>
+<dialog></dialog>
+<time></time>
+<code></code>
+<pre></pre>
+<blockquote></blockquote>
+<q></q>
+<abbr></abbr>
+<cite></cite>
+
+⚡ SELF-CLOSING TAGS (20 Examples)
+<br>
+<hr>
+<img>
+<input>
+<meta>
+<link>
+<source>
+<track>
+<area>
+<col>
+<embed>
+<param>
+<wbr>
+<base>
+<command>
+<keygen>
+<menuitem>
